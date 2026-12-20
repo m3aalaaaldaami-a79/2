@@ -1,8 +1,8 @@
 {
-  "name": "mysmartapp",
-  "productName": "MySmartApp",
+  "name": "osra-lab-app",
+  "productName": "مختبر الاسرة",
   "version": "1.0.0",
-  "description": "MySmartApp - Built with HTML to EXE Studio",
+  "description": "مختبر الاسرة - Built with HTML to EXE Studio",
   "author": "المطور الذكي",
   "main": "main.js",
   "scripts": {
@@ -10,12 +10,13 @@
     "build": "electron-builder --win"
   },
   "build": {
-    "appId": "com.smartstudio.mysmartapp",
-    "productName": "MySmartApp",
+    "appId": "com.smartstudio.osralab",
+    "productName": "مختبر الاسرة",
     "win": {
       "target": [
-        "nsis"
-      ]
+        "portable"
+      ],
+      "artifactName": "Osra-Lab-Portable-${version}.${ext}"
     },
     "nsis": {
       "oneClick": false,
